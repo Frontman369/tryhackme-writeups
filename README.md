@@ -100,7 +100,7 @@ Covered core fundamentals including:
   - Completed 31 hands-on labs covering networking, web, and security fundamentals
   - [View Certificate](certifications/pre-security-path.pdf)
 
- - TryHackMe – Cyber Security 101
+- TryHackMe – Cyber Security 101
  - [View Certificate](certifications/cyber-security-101.pdf)
 
 ---
