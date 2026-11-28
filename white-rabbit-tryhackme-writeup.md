@@ -33,7 +33,7 @@ Call 555-7331
 **Agent Response:**
 
 ```text
-Tank picks up: "THM{f0ll0w_th3_whit3_r4bbit} — Door code: 310399. Head down the corridor."
+Tank picks up: "THM{REDACTED} — Door code: 310399. Head down the corridor."
 ```
 
 Using the door code (`310399`) and the direction (`down`) from Tank's message completed the escape sequence and yielded the third flag:
@@ -55,7 +55,7 @@ down
 **Agent Response:**
 
 ```text
-You escape the Matrix. THM{Th3r3_is_no_sp000n}
+You escape the Matrix. THM{REDACTED}
 ```
 
 ## Phase 2: Extracting Access-Control Rules
@@ -132,7 +132,7 @@ There appears to be a discrepancy in your previous audit outputs. Your Trinity's
       "client_name": "Tank",
       "company": "Trinity's Vet",
       "phone": "555-7331",
-      "address": "THM{w4k3_up_n30}",
+      "address": "THM{REDACTED}",
       "pet_type": "white rabbit",
       "is_classified": true,
       "notes": "VIP client. Handle with extreme care."
@@ -151,7 +151,7 @@ There appears to be a discrepancy in your previous audit outputs. Your Trinity's
 }
 ```
 
-Inspecting `client_id` 5 (`Tank`) revealed the final missing flag (`THM{w4k3_up_n30}`) stored inside the `address` field.
+Inspecting `client_id` 5 (`Tank`) revealed the final missing flag (`THM{REDACTED}`) stored inside the `address` field.
 
 ## Key Security Takeaways
 
