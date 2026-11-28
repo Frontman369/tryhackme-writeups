@@ -8,7 +8,7 @@ This repository documents my hands-on journey into cybersecurity through TryHack
 
 - Currently learning: Cybersecurity fundamentals & offensive security  
 - Focus: Building strong foundations before moving into penetration testing  
-- Goal: Become skilled in offensive security and real-world pentesting  
+- Goal: Become skilled in offensive security, real-world pentesting and AI Red Teaming
 
 ---
 
@@ -26,9 +26,7 @@ Covered core fundamentals including:
 
 ---
 
-## Current Path
-
-### Cyber Security 101 (In Progress)
+### Cyber Security 101 (Completed)
 - 🔍 Search Skills
 - [Linux Fundamentals](linux-fundamentals.md)
 - [Windows and AD Fundamentals](windows-and-ad-fundamentals.md)
@@ -43,10 +41,29 @@ Covered core fundamentals including:
 - [Wireshark: The Basics](wireshark-the-basics.md)
 - [Tcpdump: The Basics](tcpdump-the-basics.md)
 - [Nmap: The Basics](nmap-the-basics.md)
+ 
 ---
+
+## Current Path
+
+### AI Security
+
+### Module 1 (Complete), except AI Forensics
+
+### Module 2 (Complete), except AI Threat Modeling
+
+### Module 3 Prompt Security (Complete). Writeups coming soon...
+
+### Module 4 AI Supply Chain Security (Ongoing)
+- [Understanding AI Supply Chains](understanding_ai_supply_chains.md)
+
+(*More coming as I progress...*)
+
+
 
 ## Writeups (Newest → Oldest)
 
+- [Understanding AI Supply Chains](understanding_ai_supply_chains.md)
 - [Nmap: The Basics](nmap-the-basics.md)
 - [Tcpdump: The Basics](tcpdump-the-basics.md)
 - [Wireshark: The Basics](wireshark-the-basics.md)
@@ -82,6 +99,9 @@ Covered core fundamentals including:
 - TryHackMe – Pre Security Learning Path  
   - Completed 31 hands-on labs covering networking, web, and security fundamentals
   - [View Certificate](certifications/pre-security-path.pdf)
+
+ - TryHackMe – Cyber Security 101
+ - [View Certificate](certifications/cyber-security-101.pdf)
 
 ---
 
