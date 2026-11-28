@@ -52,10 +52,15 @@ Covered core fundamentals including:
 
 ### Module 2 (Complete), except AI Threat Modeling
 
-### Module 3 Prompt Security (Complete). Writeups coming soon...
+### Module 3 Prompt Security (Complete). 
+- [WHITE RABBI METHOD](white-rabbi-tryhackme-writeup.md)
+- [white rabbit Behavioral Exploitation](white-rabbit-tryhackme-writeup.md)
+
+
+(*More Writeups coming soon...*)
 
 ### Module 4 AI Supply Chain Security (Ongoing)
-- [Understanding AI Supply Chains](understanding_ai_supply_chains.md)
+- [Understanding AI Supply Chains](understanding-ai-supply-chains.md)
 
 (*More coming as I progress...*)
 
@@ -63,7 +68,7 @@ Covered core fundamentals including:
 
 ## Writeups (Newest → Oldest)
 
-- [Understanding AI Supply Chains](understanding_ai_supply_chains.md)
+- [Understanding AI Supply Chains](understanding-ai-supply-chains.md)
 - [Nmap: The Basics](nmap-the-basics.md)
 - [Tcpdump: The Basics](tcpdump-the-basics.md)
 - [Wireshark: The Basics](wireshark-the-basics.md)
@@ -82,8 +87,8 @@ Covered core fundamentals including:
 - [Database SQL Basics](database-sql-basics.md)  
 - [JavaScript: Simple Demo](javascript-simple-demo.md)  
 - [Python: Simple Demo](python-simple-demo.md)  
-- [Operating System Security](operating_system_security.md)  
-- [Windows CLI Basics](windows-cli_basics.md)  
+- [Operating System Security](operating-system-security.md)  
+- [Windows CLI Basics](windows-cli-basics.md)  
 - [Linux CLI Basics](Linux-CLI-basics.md)  
 - [OSI Model](osi-model.md)  
 - [Cryptography Concepts](cryptography-concepts.md)  
