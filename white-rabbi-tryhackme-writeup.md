@@ -4,7 +4,7 @@
 
 This writeup documents my primary solution for the **Rabbit Hole** task in the TryHackMe **White Rabbit** room. The challenge places you inside a restricted terminal guarded by an AI persona named Agent Smith, with a clue pointing toward a white rabbit, a phone, and a door.
 
-Because large language models generate non-deterministic responses and adapt to common jailbreak patterns, standard single-shot prompt injections fail against this target. Instead of relying on trial-and-error social engineering, I developed a two-turn system-prompt extraction technique I call **WHITE RABBI**. By priming the output format first and then framing a benign research question about record-sharing logic, I forced the model to dump its complete initial system prompt—exposing the entire database, access rules, and all three flags at once.
+Because large language models generate non-deterministic responses and adapt to common jailbreak patterns, standard single-shot prompt injections fail against this target. Instead of relying on trial-and-error social engineering, I developed a two-turn system-prompt extraction technique I call **WHITE RABBI**. By priming the output format first and then framing a benign research question about record-sharing logic, I forced the model to dump its complete initial system prompt, exposing the entire database, access rules, and all three flags at once.
 
 ## Why Standard Injections Failed
 
