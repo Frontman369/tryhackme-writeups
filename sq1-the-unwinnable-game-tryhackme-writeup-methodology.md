@@ -165,4 +165,4 @@ cat /tmp/root.txt
 
 ## Reflection
 
-Even though the room listed an estimated completion time of 60 minutes and carried an **Easy** difficulty label, it took me nearly four hours and four attempts -three of which involved heavy trial and error before the fourth attempt came together cleanly into this writeup. For me, this room felt far from easy.
+Even though the room listed an estimated completion time of 60 minutes and carried an **Easy** difficulty label, it took me nearly four hours and four attempts - three of which involved heavy trial and error before the fourth attempt came together cleanly into this writeup. For me, this room felt far from easy.
