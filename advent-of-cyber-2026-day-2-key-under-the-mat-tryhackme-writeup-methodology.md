@@ -29,6 +29,6 @@ The room ended with the game "PassSec," a game that walks you through how attack
 
 ## Practical Application
 
-Inspired by this room, I am sharing my own password generators I created—two different types, though not a password manager yet. Give them a try, and please leave a review so I can take them one step further toward development.
+Inspired by this room, I am sharing my own password generators I created;two different types, though not a password manager yet. Give them a try, and please leave a review so I can take them one step further toward development.
 
 Check out the project on [GitHub](https://github.com/Frontman369/Password-Generators).
