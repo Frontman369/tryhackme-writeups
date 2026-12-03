@@ -1,4 +1,4 @@
-# SQ1: The Unwinnable Game — TryHackMe Writeup
+# SQ1: The Unwinnable Game - TryHackMe Writeup
 
 ## Overview
 
@@ -22,7 +22,7 @@ The scan showed `22/tcp` running OpenSSH (`OpenSSH 9.6p1 Ubuntu 3ubuntu13.5`) an
 
 ---
 
-### 2. Client-Side Score Forgery — Flag 1
+### 2. Client-Side Score Forgery - Flag 1
 
 The room narrative indicated that I needed to look for an asymmetry rather than play the game fairly. I opened Developer Tools (`F12`), played a round while watching the **Network** tab, and noticed a `score` request returning `{"ok": true, "won": false}`.
 
@@ -38,7 +38,7 @@ Submitting `100` unlocked the prize vault, revealed the file recovery interface,
 
 ---
 
-### 3. Command Injection to Reverse Shell — Flag 2
+### 3. Command Injection to Reverse Shell - Flag 2
 
 The newly revealed **File recovery** feature accepted a household name (such as `creekside_inn`) to pull and restore encrypted files from the Cypher Stream. I tested `creekside_inn` first to see normal output, then appended `;id` to test whether user input was passed unsafely to a shell command.
 
@@ -73,7 +73,7 @@ cat user.txt
 
 ---
 
-### 4. Enumerating Files and Deriving the `operator` Password — Flag 3
+### 4. Enumerating Files and Deriving the `operator` Password - Flag 3
 
 To move laterally from `relay` to `operator`, I checked my home directory, hidden files, shell history, and `/opt/cypher-stream` for clues or scripts left behind on the box.
 
@@ -121,7 +121,7 @@ cat operator.txt
 
 ---
 
-### 5. Privilege Escalation via `maintenance/` — Flag 5
+### 5. Privilege Escalation via `maintenance/` - Flag 5
 
 Inside `operator`'s directory, I read `README`, which explained that `operator` did not have `sudo`, but any task requiring root dropped into `~/maintenance/` would be picked up and executed automatically within a few seconds.
 
