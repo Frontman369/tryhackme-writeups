@@ -1,4 +1,4 @@
-# Advent of Cyber 2026 - Day 1 - Who's Home? Tryhackme writeup Methodology
+# Advent of Cyber 2026 Day 1 - Who's Home? Tryhackme writeup Methodology
 
 The room says:
 
